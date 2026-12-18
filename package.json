@@ -1,0 +1,11 @@
+{
+  "name": "q2-idempotency",
+  "version": "1.0.0",
+  "scripts": {
+    "server:vulnerable": "node server.js vulnerable",
+    "server:secure": "node server.js secure",
+    "test": "node attack-test.js",
+    "demo": "node run-both.js"
+  },
+  "dependencies": { "axios": "^1.7.0", "express": "^4.19.2" }
+}
